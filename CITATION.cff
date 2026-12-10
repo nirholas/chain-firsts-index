@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "chain-firsts-index"
-abstract: "Define and validate claims for notable first artifacts across Solana and EVM chains."
+abstract: "Static browser tool that turns key=value query lines (cluster, version, minBytes, window) into a SHA-256 hashed JSON envelope with a fixed RPC version setting and measures it against Solana's 4,096-byte v1 limit. It indexes and queries nothing. Runs locally."
 repository-code: "https://github.com/nirholas/chain-firsts-index"
-url: "https://three.ws"
+url: "https://nirholas.github.io/chain-firsts-index/"
 authors:
   - name: three.ws
     website: "https://three.ws"
